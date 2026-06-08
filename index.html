@@ -1,0 +1,39 @@
+<meta charset="UTF-8">
+<script>
+
+    let executa = "1"
+    while (executa === "1") {
+
+        let acerto = 0;
+        //Cabeçalho
+        alert("CADASTRO DE FILA DA TRIAGEM - HOSPITAL");
+
+        //Solicitar dados dos pacientes: Nome, Número e Idade.
+        let nome = prompt("Nome do paciênte:");
+        let idade = Number(prompt("Idade do paciênte:"));
+        let number = Number(prompt("Senha do paciênte *4 DIGITOS*: "));
+
+        alert("Nome: " + nome + "\n" + "Idade: " + idade + "\n" + "Senha: " + number);
+
+        executa = prompt("Quer cadastrar outro paciente? 1 (Sim) 0 (Não)");
+
+        //Imprimir os Dados do paciênte
+        document.write("<h2>" + "CADASTRO DE FILA DA TRIAGEM - HOSPITAL" + "<h2>")
+        document.write("Nome: " + nome);
+        document.write("<br>");
+        document.write("Idade:" + idade);
+        document.write("<br>");
+        document.write("Senha:" + number);
+
+        //Definir se o paciente: Preferêncial ou não prioritários.
+        if (idade >= 60) {
+            document.write("<br>" + "Fila: Preferêncial");
+        } else {
+            document.write("<br>" + "Fila: Não prioritários");
+        }
+
+        for (i = 1; i <= 3; i++) {
+            document.write("<br>" + "O paciente número " + "\n" + i + "\n" + "está sua frente!");
+        }
+    }
+</script>
